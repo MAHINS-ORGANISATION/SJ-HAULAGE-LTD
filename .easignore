@@ -1,0 +1,45 @@
+# EAS upload archive — extends .gitignore patterns; keep build artifacts out of the cloud bundle.
+# See: https://docs.expo.dev/build-reference/easignore/
+
+# --- same as .gitignore (dependencies & local junk) ---
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.DS_Store
+*.pem
+.env*.local
+*.tsbuildinfo
+app-example/
+/ios
+/android
+
+# --- never upload IDE / editor sockets or machine-specific paths ---
+.cursor/
+**/.cursor/**
+.vscode/
+**/.vscode/**
+**/.idea/**
+*.sock
+**/*.sock
+**/.cursor-server/**
+**/terminals/**
+
+# --- dev-only docs (not needed to compile JS bundle) ---
+EAS_BUILD_ERRORS.md
+PDF_IMPLEMENTATION_GUIDE.md
+privacy policy.rtf
+
+# --- optional: keep archive size down (images are required — do NOT ignore assets/) ---
